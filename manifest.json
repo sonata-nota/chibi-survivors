@@ -1,14 +1,14 @@
 {
-  "background_color": "#ee11ea",
-  "dir": "auto",
-  "display": "standalone",
+  "id": "/chibi-survivors/",
   "name": "Chibi Survivors",
-  "orientation": "landscape",
-  "scope": "https://sonata-nota.github.io/chibi-survivors/",
   "short_name": "Chibi",
-  "start_url": "https://sonata-nota.github.io/chibi-survivors/",
-  "theme_color": "#0085ea",
-  "id": "https://sonata-nota.github.io/chibi-survivors/",
-  "description": "Pixel anime survival game",
-  "lang": "ru"
+  "description": "Пиксельная аниме-игра на выживание",
+  "start_url": "/chibi-survivors/",
+  "scope": "/chibi-survivors/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "dir": "auto",
+  "lang": "ru",
+  "background_color": "#ee11ea",
+  "theme_color": "#0085ea"
 }
